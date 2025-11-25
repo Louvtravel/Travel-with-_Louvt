@@ -1,0 +1,18 @@
+title: "Les carnet de @_louvt"
+author: "Lou"
+description: "Carnet de voyage, photos, conseils et l'Astuce du Rat pour voyager malin."
+baseurl: ""
+url: ""
+theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: "air"
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-paginate
+  - jekyll-include-cache
+paginate: 5
+paginate_path: "/page:num/"
+collections:
+  destinations:
+    output: true
+    permalink: /destinations/:path/
